@@ -137,7 +137,8 @@ const portfolioData: Record<string, string> = {
     '\n' +
     '--------------------------------\n' +
     'SPLITBILL — proyek pribadi\n' +
-    'https://splitbill.nrarivin.online\n' +
+    'Landing : https://nrarivin.online/splitbill\n' +
+    'App     : https://splitbill.nrarivin.online\n' +
     '\n' +
     'Aplikasi bagi tagihan dari foto struk: siapa pesan apa, dan berapa yang harus dibayar.\n' +
     'Login Google, unggah atau foto struk, lalu AI membaca item, pajak, biaya lain, dan total.\n' +

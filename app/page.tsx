@@ -403,6 +403,13 @@ export default function Home() {
         </>
       )}
       <BootScreen done={bootDone} />
+      <a
+        href="/splitbill"
+        className="fixed bottom-3 left-3 z-50 text-[0.7rem] tracking-[0.08em] text-[#00ff00]/55 transition-colors hover:text-[#00ff00]"
+        style={{ fontFamily: 'var(--font-geist-mono), ui-monospace, monospace' }}
+      >
+        Splitbill
+      </a>
     </main>
   );
 }

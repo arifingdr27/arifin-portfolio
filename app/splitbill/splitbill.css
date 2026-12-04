@@ -1,0 +1,332 @@
+.splitbill-page {
+  --sb-bg: #0b0f0c;
+  --sb-fg: #e8eee9;
+  --sb-muted: #9aa89e;
+  --sb-accent: #3ecf8e;
+  --sb-accent-dim: rgba(62, 207, 142, 0.14);
+  --sb-line: rgba(232, 238, 233, 0.1);
+  --sb-surface: rgba(232, 238, 233, 0.03);
+  color: var(--sb-fg);
+  background:
+    radial-gradient(ellipse 90% 55% at 10% -10%, rgba(62, 207, 142, 0.16), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 90% 5%, rgba(62, 207, 142, 0.08), transparent 50%),
+    linear-gradient(180deg, #0b0f0c 0%, #101612 45%, #0b0f0c 100%);
+  min-height: 100dvh;
+}
+
+.splitbill-page a {
+  color: inherit;
+}
+
+.splitbill-shell {
+  width: min(680px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.splitbill-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 0;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--sb-muted);
+}
+
+.splitbill-nav a:hover {
+  color: var(--sb-accent);
+}
+
+.splitbill-hero {
+  padding: 4.5rem 0 4rem;
+  animation: sb-fade-up 0.7s ease both;
+}
+
+.splitbill-brand {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: clamp(2.75rem, 10vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin: 0 0 1.5rem;
+  color: var(--sb-fg);
+}
+
+.splitbill-hero h1 {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: clamp(1.35rem, 4.2vw, 1.85rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+  max-width: 18ch;
+}
+
+.splitbill-lead {
+  margin: 0 0 1.75rem;
+  color: var(--sb-muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+  max-width: 34ch;
+}
+
+.splitbill-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: center;
+}
+
+.splitbill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.25rem;
+  border-radius: 0.4rem;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 560;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.splitbill-btn-primary {
+  background: var(--sb-accent);
+  color: #06110b;
+}
+
+.splitbill-btn-primary:hover {
+  background: #54db9c;
+  transform: translateY(-1px);
+}
+
+.splitbill-btn-secondary {
+  color: var(--sb-muted);
+  border-bottom: 1px solid var(--sb-line);
+  padding: 0.35rem 0;
+  border-radius: 0;
+}
+
+.splitbill-btn-secondary:hover {
+  color: var(--sb-fg);
+  border-bottom-color: var(--sb-accent);
+}
+
+.splitbill-section {
+  padding: 3.25rem 0;
+  border-top: 1px solid var(--sb-line);
+  animation: sb-fade-up 0.75s ease both;
+  animation-delay: 0.08s;
+}
+
+.splitbill-section h2 {
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-size: clamp(1.2rem, 3.5vw, 1.45rem);
+  font-weight: 560;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.5rem;
+}
+
+.splitbill-section-lead {
+  margin: 0 0 1.75rem;
+  color: var(--sb-muted);
+  line-height: 1.55;
+  max-width: 42ch;
+}
+
+.splitbill-steps {
+  display: grid;
+  gap: 1.35rem;
+  counter-reset: sb-step;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.splitbill-steps li {
+  counter-increment: sb-step;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.9rem;
+  align-items: start;
+}
+
+.splitbill-steps li::before {
+  content: counter(sb-step);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--sb-accent);
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  background: var(--sb-accent-dim);
+  display: grid;
+  place-items: center;
+  margin-top: 0.1rem;
+}
+
+.splitbill-steps h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 560;
+}
+
+.splitbill-steps p {
+  margin: 0;
+  color: var(--sb-muted);
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.splitbill-features {
+  display: grid;
+  gap: 1.15rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .splitbill-features {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem 1.5rem;
+  }
+}
+
+.splitbill-features h3 {
+  margin: 0 0 0.3rem;
+  font-size: 0.98rem;
+  font-weight: 560;
+}
+
+.splitbill-features p {
+  margin: 0;
+  color: var(--sb-muted);
+  line-height: 1.5;
+  font-size: 0.92rem;
+}
+
+.splitbill-audience {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.splitbill-audience li {
+  color: var(--sb-muted);
+  line-height: 1.5;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.splitbill-audience li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--sb-accent);
+}
+
+.splitbill-faq {
+  display: grid;
+  gap: 0;
+}
+
+.splitbill-faq details {
+  border-top: 1px solid var(--sb-line);
+  padding: 1rem 0;
+}
+
+.splitbill-faq details:last-child {
+  border-bottom: 1px solid var(--sb-line);
+}
+
+.splitbill-faq summary {
+  cursor: pointer;
+  font-weight: 560;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.splitbill-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.splitbill-faq summary::after {
+  content: "+";
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  color: var(--sb-accent);
+  font-size: 1.1rem;
+}
+
+.splitbill-faq details[open] summary::after {
+  content: "–";
+}
+
+.splitbill-faq p {
+  margin: 0.75rem 0 0;
+  color: var(--sb-muted);
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.splitbill-closing {
+  padding: 3.5rem 0 4.5rem;
+  border-top: 1px solid var(--sb-line);
+  text-align: left;
+}
+
+.splitbill-closing p {
+  margin: 0 0 1.25rem;
+  color: var(--sb-muted);
+  line-height: 1.55;
+  max-width: 36ch;
+}
+
+.splitbill-footer {
+  padding: 1.5rem 0 2rem;
+  border-top: 1px solid var(--sb-line);
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: var(--sb-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  justify-content: space-between;
+}
+
+.splitbill-footer a:hover {
+  color: var(--sb-accent);
+}
+
+@keyframes sb-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splitbill-hero,
+  .splitbill-section {
+    animation: none;
+  }
+
+  .splitbill-btn-primary:hover {
+    transform: none;
+  }
+}
